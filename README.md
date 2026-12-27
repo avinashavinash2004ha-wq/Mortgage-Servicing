@@ -105,4 +105,4 @@ and all members of the Board of Directors, respectively.
 (e) Senior level employees represents employees with the titles of Managing Director and above.
 (f) Excludes Todd A. Combs, who resigned from the Firm’s Board of Directors, effective December 7, 2025. Refer to Recent Events on page 50 
 for additional information.
-(g) The Firm has not asked members of the Board of Directors to self-identify disability status
+(g) The Firm has not asked members of the Board of Directors to self-identify disability status.
